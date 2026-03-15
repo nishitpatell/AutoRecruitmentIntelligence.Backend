@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+deltalake
+pandas
+python-dotenv
+python-multipart
+boto3
+python-jose[cryptography]
+email-validator
+boto3

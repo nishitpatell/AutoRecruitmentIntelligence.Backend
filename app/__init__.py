@@ -1,0 +1,1 @@
+"""AutoRecruitmentIntelligence backend application package."""

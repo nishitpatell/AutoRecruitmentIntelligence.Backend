@@ -1,0 +1,13 @@
+{
+  "applicant_email": "applicant.3d095b34@example.com",
+  "employer_email": "employer.ebc8bc8e@example.com",
+  "password": "Password123!",
+  "applicant_user_id": "935c01e5-522d-4ea9-8423-2be526e55e34",
+  "employer_user_id": "631f044f-890f-44a2-a250-c8440de8fb93",
+  "applicant_token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI5MzVjMDFlNS01MjJkLTRlYTktODQyMy0yYmU1MjZlNTVlMzQiLCJlbWFpbCI6ImFwcGxpY2FudC4zZDA5NWIzNEBleGFtcGxlLmNvbSIsInJvbGUiOiJhcHBsaWNhbnQiLCJleHAiOjE3NzM2MTk5MjN9.1FqPNPRkG0RL4ql-tP34CPdietbleb2AGx-UbK4yssg",
+  "employer_token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2MzFmMDQ0Zi04OTBmLTQ0YTItYTI1MC1jODQ0MGRlOGZiOTMiLCJlbWFpbCI6ImVtcGxveWVyLmViYzhiYzhlQGV4YW1wbGUuY29tIiwicm9sZSI6ImVtcGxveWVyIiwiZXhwIjoxNzczNjE5OTIzfQ.WIUfBx0tMMsR-McfdRP0Pa0Vgr-xIiJnHUW8zYZrB1A",
+  "application_id": "9f16defc-e1c3-404f-a949-2bd0eb8d8cec",
+  "job_id": "JOB-DE-001",
+  "stored_file_path": "C:\\0.PROJECT\\KenxAIHackathon\\DataPipeLine\\job-de-001_applicant_e2e_9f16defc-e1c3-404f-a949-2bd0eb8d8cec_20260315001203664787.pdf",
+  "stored_file_name": "job-de-001_applicant_e2e_9f16defc-e1c3-404f-a949-2bd0eb8d8cec_20260315001203664787.pdf"
+}
